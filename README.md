@@ -10,6 +10,6 @@ Curso aberto (formato ARCKHÉ AI v2): o método de um especialista virando seu m
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-mentor-especialista-curso/cursos/313-mentor-especialista-o-metodo-de-um-especialista-virando-seu-mentor-no-claude-code/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-mentor-especialista-curso/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-mentor-especialista-curso/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-mentor-especialista-curso/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-mentor-especialista-curso/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-mentor-especialista-curso/)
